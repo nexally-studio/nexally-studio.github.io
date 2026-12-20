@@ -12,25 +12,26 @@
 
 <article id="ko" lang="ko">
 <h1>스냅타이디(SnapTidy) 개인정보처리방침</h1>
-<p class="meta">시행일: 2026-12-11 · 운영자: Nexally · 문의: <a href="mailto:nexally.ceo@gmail.com">nexally.ceo@gmail.com</a></p>
+<p class="meta">시행일: 2026-12-21 · 운영자: Nexally · 문의: <a href="mailto:nexally.ceo@gmail.com">nexally.ceo@gmail.com</a></p>
 <h2>1. 요약</h2>
 <ul>
 <li>스냅타이디는 <strong>서버를 운영하지 않으며, 운영자는 이용자의 개인정보를 수집하지 않습니다.</strong></li>
 <li>스크린샷 이미지, 이미지에서 읽은 글자(OCR), 검색어, 클립보드 내용은 <strong>이용자의 기기 안에서만 처리</strong>되고 기기 밖으로 전송되지 않습니다. 클라우드 백업에도 포함되지 않습니다.</li>
 <li>앱은 광고를 보여 주기 위해 <strong>Google AdMob</strong>을, 글자 인식·번역·언어 식별을 위해 <strong>Google ML Kit</strong>을 사용하며, 이 과정에서 Google이 아래 3항의 정보를 수집할 수 있습니다. 이미지·인식한 글자·번역할 글은 포함되지 않습니다.</li>
+<li>iPhone·iPad에서는 처음 실행할 때 Apple의 <strong>앱 추적 투명성</strong> 창으로 추적 허용 여부를 묻습니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있습니다.</li>
 </ul>
 <h2>2. 앱이 기기 안에서 처리하는 정보</h2>
 <table>
 <tr><th>정보</th><th>사용 목적</th><th>저장 위치</th><th>기기 밖 전송</th></tr>
-<tr><td>사진(스크린샷) 및 그 안의 글자</td><td>분류·검색·내보내기</td><td>기기 내부 저장소(앱 전용 폴더의 데이터베이스)</td><td>없음</td></tr>
+<tr><td>사진(스크린샷) 및 그 안의 글자</td><td>분류·검색·내보내기 (iPhone·iPad에서는 사진 앱의 "스크린샷" 앨범만 읽습니다)</td><td>기기 내부 저장소(앱 전용 폴더의 데이터베이스)</td><td>없음</td></tr>
 <tr><td>검색어, 최근 검색</td><td>검색 편의</td><td>앱 내부 데이터베이스</td><td>없음</td></tr>
-<tr><td>클립보드 텍스트("클립보드 자동 저장"을 사용자가 켠 경우에만 앱으로 돌아올 때 읽음 — 기본은 꺼짐이며, 처음 설정할 때나 설정에서 켜고 끌 수 있음)</td><td>클립보드 기록</td><td>앱 내부 데이터베이스</td><td>없음</td></tr>
+<tr><td>클립보드 텍스트("클립보드 자동 저장"을 사용자가 켠 경우에만 앱으로 돌아올 때 읽음 — 기본은 꺼짐이며, 처음 설정할 때나 설정에서 켜고 끌 수 있음. iPhone·iPad에서는 클립보드를 자동으로 읽지 않으며, 이용자가 직접 붙여 넣을 때만 저장합니다.)</td><td>클립보드 기록</td><td>앱 내부 데이터베이스</td><td>없음</td></tr>
 <tr><td>앱 설정(앨범 선택, 잠금 설정 등)</td><td>설정 유지</td><td>앱 내부 설정 파일</td><td>없음</td></tr>
 </table>
 <ul>
 <li>계좌번호·승인번호·전화번호처럼 민감한 값을 복사하면 클립보드에 "민감" 표시를 하고, 설정에 따라 1분 뒤 클립보드에서 지웁니다.</li>
-<li>"닫아 둬도 새 스크린샷 미리 분석"이 켜져 있으면 앱이 꺼져 있어도 새 스크린샷을 기기 안에서 분석해 둡니다(처음 설정할 때 안내하며 설정에서 끌 수 있음). 이 분석 결과도 기기 밖으로 나가지 않습니다.</li>
-<li>앱 잠금을 켜면 기기 인증(지문·얼굴·PIN)을 거치기 전에는 내용을 보여 주지 않고, 최근 앱 화면에서도 내용을 가립니다.</li>
+<li>(Android) "닫아 둬도 새 스크린샷 미리 분석"이 켜져 있으면 앱이 꺼져 있어도 새 스크린샷을 기기 안에서 분석해 둡니다(처음 설정할 때 안내하며 설정에서 끌 수 있음). 이 분석 결과도 기기 밖으로 나가지 않습니다.</li>
+<li>앱 잠금을 켜면 기기 인증(지문·얼굴 인식·Face ID·Touch ID·기기 암호/PIN)을 거치기 전에는 내용을 보여 주지 않고, 최근 앱 화면(앱 전환기)에서도 내용을 가립니다.</li>
 <li>PDF·텍스트 내보내기는 이용자가 직접 공유 시트를 열 때에만 외부로 나가며, 만든 임시 파일은 공유 직후 삭제합니다.</li>
 </ul>
 <h3>번역 기능</h3>
@@ -44,15 +45,17 @@
 <h3>광고 SDK(Google AdMob)</h3>
 <p>앱은 Google AdMob 광고를 표시합니다. Google은 광고 제공·측정·부정 사용 방지를 위해 다음 정보를 수집할 수 있습니다.</p>
 <ul>
-<li>광고 ID(기기 광고 식별자), IP 주소, 기기·OS 정보, 앱 버전, 광고 노출·클릭 등 광고 상호작용, 진단 정보</li>
+<li>광고 ID(Android 광고 ID, iOS 광고 식별자(IDFA) — iOS는 추적을 허용한 경우에만), IP 주소, 기기·OS 정보, 앱 버전, 광고 노출·클릭 등 광고 상호작용, 진단 정보</li>
+<li>IP 주소로 추정한 대략적인 위치(국가·도시 수준)</li>
 </ul>
 <p><strong>앱은 광고 요청에 이미지·글자·검색어·클립보드 등 콘텐츠 정보를 넣지 않습니다.</strong> 자세한 내용은 Google의 정책을 참고하세요: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> · <a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a></p>
 <h3>Google ML Kit이 수집하는 정보 (글자 인식·번역·언어 식별)</h3>
-<p>ML Kit은 이미지·글자를 분석하는 일은 기기 안에서 하지만, Google은 SDK가 정상 동작하는지 확인하고 개선하기 위해 <strong>기능 사용 통계·진단 정보</strong>(설치별 식별자, 기기·앱 정보, 성능 지표, 오류 코드, 언어 설정 등)를 HTTPS로 수집합니다. 번역 기능은 원본·대상 언어 정보도 사용합니다. <strong>이미지·인식한 글자·번역할 글은 전송되지 않습니다.</strong> 자세한 내용: <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a></p>
+<p>ML Kit은 이미지·글자를 분석하는 일은 기기 안에서 하지만, Google은 SDK가 정상 동작하는지 확인하고 개선하기 위해 <strong>기능 사용 통계·진단 정보</strong>(설치별 식별자, 기기·앱 정보, 성능 지표, 오류 코드, 언어 설정 등)를 HTTPS로 수집합니다. 번역 기능은 원본·대상 언어 정보도 사용합니다. <strong>이미지·인식한 글자·번역할 글은 전송되지 않습니다.</strong> 언어 식별 기능은 식별된 언어 정보도 진단에 사용합니다. 자세한 내용: Android <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a> · iOS <a href="https://developers.google.com/ml-kit/ios-data-disclosure">developers.google.com/ml-kit/ios-data-disclosure</a></p>
 <h2>4. 동의 및 선택권</h2>
 <ul>
 <li>동의가 필요한 지역에서는 앱 최초 실행 시 Google의 동의 안내(UMP)가 표시됩니다. 앱 안 <strong>설정 &gt; 개인정보 보호 옵션</strong>에서 언제든 선택을 바꿀 수 있습니다(동의 선택이 필요한 지역에서만 이 항목이 보입니다).</li>
 <li>기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다.</li>
+<li>iPhone·iPad: 처음 실행할 때 <strong>앱 추적 투명성</strong> 창에서 추적을 허용하거나 거부할 수 있습니다. 나중에는 <strong>설정 앱 &gt; 개인정보 보호 및 보안 &gt; 추적</strong>에서 바꿀 수 있습니다. 거부하면 광고 식별자(IDFA)가 광고에 쓰이지 않으며, 광고는 계속 표시되지만 맞춤 광고가 아닐 수 있습니다.</li>
 </ul>
 <h2>5. 개인정보의 보관 및 이용 기간</h2>
 <ul>
@@ -64,12 +67,12 @@
 <ul>
 <li>앱 안 <strong>설정 &gt; 모든 데이터 삭제</strong>를 누르면 분석 결과·클립 기록·번역 결과·설정이 즉시 지워집니다(갤러리의 원본 사진은 지워지지 않습니다). 클립 기록 삭제, 숨긴 항목 삭제처럼 일부만 지우는 기능도 있습니다.</li>
 <li>앱을 삭제하면 앱이 저장한 모든 데이터가 기기에서 삭제됩니다.</li>
-<li>운영자는 이용자의 개인정보를 보관하지 않으므로 별도의 파기 대상이 없습니다. 광고 관련 정보의 삭제는 Google 계정/기기 설정에서 할 수 있습니다.</li>
+<li>운영자는 이용자의 개인정보를 보관하지 않으므로 별도의 파기 대상이 없습니다. 광고 관련 정보의 삭제는 Google 계정 또는 기기(Android·iOS) 설정에서 할 수 있습니다.</li>
 </ul>
 <h2>7. 개인정보의 안전성 확보 조치</h2>
 <ul>
-<li>분석 결과·클립 기록은 앱 전용 저장소에만 두고, 클라우드 백업·기기 이전 백업에 포함하지 않습니다.</li>
-<li>앱 잠금(지문·얼굴·PIN)을 켜면 인증 전에는 내용을 보여 주지 않고, 최근 앱 화면에서도 내용을 가립니다.</li>
+<li>분석 결과·클립 기록은 앱 전용 저장소에만 두고, 클라우드 백업(Google 백업·iCloud 백업)과 기기 이전 백업에 포함하지 않습니다.</li>
+<li>앱 잠금(지문·얼굴 인식·Face ID·Touch ID·기기 암호/PIN)을 켜면 인증 전에는 내용을 보여 주지 않고, 최근 앱 화면(앱 전환기)에서도 내용을 가립니다.</li>
 <li>앱은 이용자의 이미지·글자·검색어·클립보드를 네트워크로 보내지 않으며 운영자의 서버도 없습니다. 외부와의 통신은 Google SDK가 HTTPS로 합니다.</li>
 <li>앱의 로그에는 글자·검색어·클립 내용을 남기지 않습니다.</li>
 <li>링크를 열기 전에 실제 주소를 보여 주고 확인을 받으며, 위험한 형식의 주소는 열지 않습니다.</li>
@@ -79,11 +82,11 @@
 <ul>
 <li>이전받는 자: Google LLC (문의처는 Google의 개인정보처리방침 <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> 에 있습니다)</li>
 <li>이전 국가: 미국 등 Google의 서버가 있는 국가</li>
-<li>이전 항목: 3항에 적은 정보(광고 ID, IP 주소, 기기·OS 정보, 앱 버전, 광고 상호작용, 설치별 식별자, 진단·사용 통계). 이미지·인식한 글자·검색어·클립보드는 포함되지 않습니다.</li>
+<li>이전 항목: 3항에 적은 정보(광고 ID, IP 주소, 기기·OS 정보, 앱 버전, 광고 상호작용, 설치별 식별자, 진단·사용 통계, 대략적인 위치(IP 기반)). 이미지·인식한 글자·검색어·클립보드는 포함되지 않습니다.</li>
 <li>이전 시점·방법: 앱을 사용하는 동안 네트워크를 통해 HTTPS로 전송</li>
 <li>이전 목적: 광고 제공·측정·부정 사용 방지, SDK 정상 동작 확인과 개선</li>
 <li>보유·이용 기간: Google의 정책에 따름</li>
-<li>거부 방법과 효과: 동의가 필요한 지역에서는 동의를 거부할 수 있고(설정 &gt; 개인정보 보호 옵션), 광고 ID는 기기 설정에서 재설정·삭제할 수 있습니다. 이 통신은 광고 표시와 글자 인식에 필요한 것이어서, 모두 거부하려면 앱을 사용하지 않아야 합니다.</li>
+<li>거부 방법과 효과: 동의가 필요한 지역에서는 동의를 거부할 수 있고(설정 &gt; 개인정보 보호 옵션), 광고 ID는 기기 설정에서 재설정·삭제할 수 있습니다. 이 통신은 광고 표시와 글자 인식에 필요한 것이어서, 모두 거부하려면 앱을 사용하지 않아야 합니다. iPhone·iPad에서는 설정 앱 &gt; 개인정보 보호 및 보안 &gt; 추적에서 추적을 거부할 수 있습니다.</li>
 </ul>
 <h2>9. 맞춤형 광고(행태정보)</h2>
 <ul>
@@ -91,13 +94,13 @@
 <li>수집 항목: 광고 ID, 광고 노출·클릭 등 앱 이용 중의 광고 상호작용, 기기·앱 정보</li>
 <li>이용 목적: 광고 제공과 (허용된 경우) 맞춤형 광고</li>
 <li>보유·이용 기간: Google의 정책에 따름</li>
-<li>거부 방법: 기기의 Google 광고 설정에서 광고 ID를 재설정·삭제하거나 광고 맞춤설정을 끌 수 있고, 동의가 필요한 지역에서는 앱 안 <strong>설정 &gt; 개인정보 보호 옵션</strong>에서 선택을 바꿀 수 있습니다.</li>
+<li>거부 방법: 기기의 Google 광고 설정에서 광고 ID를 재설정·삭제하거나 광고 맞춤설정을 끌 수 있고, 동의가 필요한 지역에서는 앱 안 <strong>설정 &gt; 개인정보 보호 옵션</strong>에서 선택을 바꿀 수 있습니다. iPhone·iPad에서는 앱 추적 투명성 창에서 거부하거나, 설정 앱 &gt; 개인정보 보호 및 보안 &gt; 추적에서 SnapTidy의 추적을 끌 수 있습니다.</li>
 <li>앱은 광고 요청에 이미지·글자·검색어·클립보드를 넣지 않습니다.</li>
 </ul>
 <h2>10. 정보주체의 권리와 행사 방법</h2>
 <ul>
 <li>운영자가 보관하는 개인정보가 없으므로 운영자에게 열람·정정·삭제·처리정지를 요구할 대상 정보가 없습니다. 기기 안의 데이터는 앱에서 직접 확인·수정·삭제할 수 있습니다.</li>
-<li>Google이 수집한 정보는 Google 계정/기기 설정에서 확인·관리할 수 있습니다.</li>
+<li>Google이 수집한 정보는 Google 계정 또는 기기(Android·iOS) 설정에서 확인·관리할 수 있습니다.</li>
 <li>권리 행사나 문의는 아래 14항의 이메일로 하실 수 있습니다. 법정대리인도 같은 방법으로 요청할 수 있습니다.</li>
 </ul>
 <h2>11. 권익침해 구제방법</h2>
@@ -122,25 +125,26 @@
 
 <article id="en" lang="en">
 <h1>SnapTidy Privacy Policy</h1>
-<p class="meta">Effective: 2026-12-11 · Operator: Nexally · Contact: <a href="mailto:nexally.ceo@gmail.com">nexally.ceo@gmail.com</a></p>
+<p class="meta">Effective: 2026-12-21 · Operator: Nexally · Contact: <a href="mailto:nexally.ceo@gmail.com">nexally.ceo@gmail.com</a></p>
 <h2>1. Summary</h2>
 <ul>
 <li>SnapTidy <strong>runs no server, and the operator collects no personal information</strong> from you.</li>
 <li>Your screenshots, the text recognized in them (OCR), your search queries and clipboard contents are <strong>processed only on your device</strong> and are never sent off it. They are also excluded from cloud backups.</li>
 <li>The app shows ads through <strong>Google AdMob</strong> and uses <strong>Google ML Kit</strong> for text recognition, translation and language identification; Google may collect the information in section 3. That never includes your images, recognized text or text to translate.</li>
+<li>On iPhone and iPad, the app asks through Apple's <strong>App Tracking Transparency</strong> prompt on first launch whether you allow tracking. Every feature works whether or not you allow it.</li>
 </ul>
 <h2>2. What the app processes on your device</h2>
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Where it is stored</th><th>Sent off the device</th></tr>
-<tr><td>Photos (screenshots) and the text in them</td><td>Sorting, search, export</td><td>Database in the app's private storage</td><td>No</td></tr>
+<tr><td>Photos (screenshots) and the text in them</td><td>Sorting, search, export (on iPhone and iPad, only the Photos "Screenshots" album is read)</td><td>Database in the app's private storage</td><td>No</td></tr>
 <tr><td>Search queries and recent searches</td><td>Search convenience</td><td>App database</td><td>No</td></tr>
-<tr><td>Clipboard text (read when you return to the app only if you turn "Save copied text automatically" on — it is off by default, and you can turn it on or off during first-time setup or later in Settings)</td><td>Clipboard history</td><td>App database</td><td>No</td></tr>
+<tr><td>Clipboard text (read when you return to the app only if you turn "Save copied text automatically" on — it is off by default, and you can turn it on or off during first-time setup or later in Settings. On iPhone and iPad the app never reads the clipboard automatically; it saves text only when you paste it yourself.)</td><td>Clipboard history</td><td>App database</td><td>No</td></tr>
 <tr><td>App settings (albums, lock options)</td><td>Remembering settings</td><td>App preferences</td><td>No</td></tr>
 </table>
 <ul>
 <li>When you copy a sensitive value (account number, approval number, phone number) the app marks the clip as sensitive and, depending on your setting, clears it from the clipboard after one minute.</li>
-<li>With "Pre-analyze new screenshots when the app is closed" on, the app analyzes new screenshots on your device even while it is closed (explained at first setup, can be turned off in Settings). Those results never leave the device either.</li>
-<li>With App Lock on, content stays hidden until you authenticate (fingerprint, face or PIN) and is hidden in the recent-apps preview.</li>
+<li>(Android) With "Pre-analyze new screenshots when the app is closed" on, the app analyzes new screenshots on your device even while it is closed (explained at first setup, can be turned off in Settings). Those results never leave the device either.</li>
+<li>With App Lock on, content stays hidden until you authenticate (fingerprint, face unlock, Face ID, Touch ID, device passcode/PIN) and is hidden in the recent-apps preview (app switcher).</li>
 <li>PDF/text export leaves the app only when you open the share sheet yourself; temporary files are deleted right after sharing.</li>
 </ul>
 <h3>Translation</h3>
@@ -152,14 +156,15 @@
 </ul>
 <h2>3. Information collected by third-party SDKs</h2>
 <h3>Ad SDK (Google AdMob)</h3>
-<p>Google may collect, for serving, measuring and securing ads: advertising ID, IP address, device and OS information, app version, ad impressions/clicks and diagnostics.</p>
+<p>Google may collect, for serving, measuring and securing ads: advertising ID (Android advertising ID; on iOS the IDFA, only if you allow tracking), IP address, approximate location (country/city level) inferred from IP address, device and OS information, app version, ad impressions/clicks and diagnostics.</p>
 <p><strong>The app never puts images, recognized text, search queries or clipboard contents into ad requests.</strong> See Google's policies: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> · <a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a></p>
 <h3>Google ML Kit (text recognition, translation, language identification)</h3>
-<p>ML Kit analyzes images and text <strong>on your device</strong>, but Google collects usage statistics and diagnostics over HTTPS to keep the SDK working and to improve it: an installation identifier, device and app information, performance metrics, error codes and language settings. Translation also uses the source and target languages. <strong>Your images, recognized text and text to translate are not sent.</strong> Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a></p>
+<p>ML Kit analyzes images and text <strong>on your device</strong>, but Google collects usage statistics and diagnostics over HTTPS to keep the SDK working and to improve it: an installation identifier, device and app information, performance metrics, error codes and language settings. Translation also uses the source and target languages. <strong>Your images, recognized text and text to translate are not sent.</strong> Language identification also uses the identified language for diagnostics. Details: Android <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a> · iOS <a href="https://developers.google.com/ml-kit/ios-data-disclosure">developers.google.com/ml-kit/ios-data-disclosure</a></p>
 <h2>4. Consent and choices</h2>
 <ul>
 <li>In regions that require consent, Google's consent form (UMP) appears on first launch. You can change your choice any time in <strong>Settings &gt; Privacy options</strong> (this entry appears only where a consent choice is required).</li>
 <li>You can reset your advertising ID or turn off ad personalization in your device settings.</li>
+<li>iPhone and iPad: allow or deny tracking in the <strong>App Tracking Transparency</strong> prompt on first launch, and change it later in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. If you deny it, the IDFA is not used for ads; ads still appear but may be less relevant.</li>
 </ul>
 <h2>5. Retention</h2>
 <ul>
@@ -171,12 +176,12 @@
 <ul>
 <li><strong>Settings &gt; Delete all data</strong> removes analysis results, clipboard history, translations and settings immediately (original photos in your gallery are not touched). You can also delete only part of it, for example clipboard history or hidden items.</li>
 <li>Uninstalling the app removes everything the app stored on the device.</li>
-<li>The operator holds no personal data about you, so there is nothing for the operator to destroy. Ad-related data can be managed through your Google account/device settings.</li>
+<li>The operator holds no personal data about you, so there is nothing for the operator to destroy. Ad-related data can be managed through your Google account or device (Android/iOS) settings.</li>
 </ul>
 <h2>7. Security measures</h2>
 <ul>
-<li>Analysis results and clipboard history live only in the app's private storage and are excluded from cloud and device-transfer backups.</li>
-<li>With App Lock on, content stays hidden until you authenticate (fingerprint, face or PIN) and is hidden in the recent-apps preview.</li>
+<li>Analysis results and clipboard history live only in the app's private storage and are excluded from cloud backups (Google backup, iCloud backup) and device-transfer backups.</li>
+<li>With App Lock on, content stays hidden until you authenticate (fingerprint, face unlock, Face ID, Touch ID, device passcode/PIN) and is hidden in the recent-apps preview (app switcher).</li>
 <li>The app sends none of your images, text, searches or clipboard contents over the network, and there is no operator server. Communication with outside parties is done by Google's SDKs over HTTPS.</li>
 <li>The app's logs do not contain text, searches or clip contents.</li>
 <li>Before opening a link the app shows the real address and asks first; dangerous address types are not opened.</li>
@@ -186,11 +191,11 @@
 <ul>
 <li>Recipient: Google LLC (contact details are in Google's privacy policy at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)</li>
 <li>Countries: the United States and other countries where Google operates servers</li>
-<li>Items: the information in section 3 (advertising ID, IP address, device and OS information, app version, ad interactions, installation identifier, diagnostics and usage statistics). Images, recognized text, searches and clipboard contents are not included.</li>
+<li>Items: the information in section 3 (advertising ID, IP address, device and OS information, app version, ad interactions, installation identifier, diagnostics and usage statistics, approximate location (IP-based)). Images, recognized text, searches and clipboard contents are not included.</li>
 <li>When and how: over the network via HTTPS while you use the app</li>
 <li>Purpose: serving, measuring and securing ads; keeping the SDKs working and improving them</li>
 <li>Retention: according to Google's policies</li>
-<li>How to refuse and what it means: where consent is required you can decline it (Settings &gt; Privacy options), and you can reset or delete your advertising ID in your device settings. This communication is needed to show ads and recognize text, so refusing all of it means not using the app.</li>
+<li>How to refuse and what it means: where consent is required you can decline it (Settings &gt; Privacy options), and you can reset or delete your advertising ID in your device settings. This communication is needed to show ads and recognize text, so refusing all of it means not using the app. On iPhone and iPad you can deny tracking in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
 </ul>
 <h2>9. Personalized ads (behavioral information)</h2>
 <ul>
@@ -198,13 +203,13 @@
 <li>Items: advertising ID, ad impressions/clicks and other ad interactions while you use the app, device and app information</li>
 <li>Purpose: serving ads and, where allowed, personalized ads</li>
 <li>Retention: according to Google's policies</li>
-<li>How to refuse: reset or delete your advertising ID or turn off ad personalization in your device's Google ads settings; where consent is required you can change your choice in <strong>Settings &gt; Privacy options</strong> in the app.</li>
+<li>How to refuse: reset or delete your advertising ID or turn off ad personalization in your device's Google ads settings; where consent is required you can change your choice in <strong>Settings &gt; Privacy options</strong> in the app. On iPhone and iPad, deny tracking in the App Tracking Transparency prompt or turn off tracking for SnapTidy in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
 <li>The app never puts images, recognized text, searches or clipboard contents into ad requests.</li>
 </ul>
 <h2>10. Your rights and how to use them</h2>
 <ul>
 <li>The operator keeps no personal information about you, so there is nothing to access, correct, delete or restrict at the operator. You can see, edit and delete the data on your device directly in the app.</li>
-<li>What Google collects can be reviewed and managed in your Google account/device settings.</li>
+<li>What Google collects can be reviewed and managed in your Google account or device (Android/iOS) settings.</li>
 <li>To exercise your rights or ask a question, email the address in section 14. A legal guardian can make a request the same way.</li>
 </ul>
 <h2>11. Remedies for privacy infringement (Republic of Korea)</h2>
